@@ -2,7 +2,7 @@
 connor day
 data science @ uc san diego
 
-python, statistical analysis and modeling, vector search and embeddings.
+projects inspired by personal interests
 ```
 
 [connor.day](https://connor.day)
